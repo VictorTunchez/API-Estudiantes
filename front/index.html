@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>CRUD PARCIAL II</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+  <h1>Menu</h1>
+
+  <nav>
+    <button onclick="mostrarCRUD('estudiantes')">Estudiantes</button>
+    <button onclick="mostrarCRUD('carreras')">Carreras</button>
+    <button onclick="mostrarCRUD('facultades')">Facultades</button>
+  </nav>
+
+  <iframe id="iframe-estudiantes" src="estudiantes.html" class="active"></iframe>
+  <iframe id="iframe-carreras" src="carreras.html"></iframe>
+  <iframe id="iframe-facultades" src="facultades.html"></iframe>
+  
+  <script>
+    function mostrarCRUD(crud) {
+      document.querySelectorAll('iframe').forEach(f => f.classList.remove('active'));
+      document.getElementById('iframe-' + crud).classList.add('active');
+    }
+  </script>
+</body>
+</html>

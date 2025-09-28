@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>CRUD Facultades</title>
+  <link rel="stylesheet" href="app.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Facultades</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nombre Facultad</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody id="tabla-facultades"></tbody>
+  </table>
+
+  <h2>Agregar / Editar Facultad</h2>
+  <form id="form-facultad">
+    <input type="hidden" id="idFacultad">
+    <input type="text" id="nombreFacultad" placeholder="Nombre de la Facultad" required>
+    <button type="submit">Guardar</button>
+  </form>
+
+  <script src="facultadesServices.js"></script>
+  <script src="facultades.js"></script>
+</body>
+</html>
